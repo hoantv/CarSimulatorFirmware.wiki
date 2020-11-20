@@ -1,0 +1,2 @@
+An AASD-based Wheelbase is a cost effective option that will give performance similar to a Simucube or Mige-type setup. As the servo driver is paired with the motor, both are ordered as a package from a supplier on Aliexpress.
+The only other part required (besides wiring and EMI management parts) is the controller. The options for this are an STM32 board (link below). However, the greatly simplified option is to order a Thanos TDD Board from Tindie (also linked below).
