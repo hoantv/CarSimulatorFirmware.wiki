@@ -1,0 +1,1 @@
+This reference table explains each of the parameters required for setup:
