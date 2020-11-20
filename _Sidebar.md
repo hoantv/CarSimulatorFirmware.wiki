@@ -17,6 +17,8 @@
 
 ### AASD Servo Driver and Motor
 [Recommended Purchase List](https://github.com/hoantv/CarSimulatorFirmware/wiki/Recommended-Purchase-List)
+
+[Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
