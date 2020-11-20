@@ -23,7 +23,7 @@ The only other part required (besides wiring and EMI management parts) is the co
 130ST-M15015 220V 2.3kW 1500RPM 15Nm
 </td>
     <td>$317.50 + shipping ($150+)</td>
-    <td>[Link](https://www.aliexpress.com/item/32853791748.html)</td>
+    <td><a href="https://www.aliexpress.com/item/32853791748.html"></td>
   </tr>
   <tr>
     <td></td>
