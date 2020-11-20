@@ -12,5 +12,7 @@
 [Skills and Equipment Required]()
 
 [Select Your Build Path]()
+
+[AASD Servo Driver and Motor Build]()
 ### Support
 [Support Channels]()
