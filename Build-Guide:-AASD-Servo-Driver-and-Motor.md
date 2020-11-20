@@ -38,34 +38,34 @@ $99
 <a href="https://www.tindie.com/products/tronicgr/tdd-micro-direct-drive-wheel-controller/">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>STM32 Programmer</td>
+    <td>$3.99</td>
+    <td><a href="https://www.banggood.com/Geekcreit-3_3V-5V-XTW-ST-LINK-V2-STM8-STM32-Simulator-Programmer-Downloader-Debugger-500MA-Fuse-Short-Circuit-Protection-Aluminum-Alloy-U-Disk-Shell-With-20cm-Dupont-Wire-p-1177014.html">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>DB25 male-to-male cable (straight)</td>
+    <td>$6.95</td>
+    <td><a href="https://www.ebay.com/itm/6-DB25-Male-to-Male-Molded-Straight-thru-cable-High-Quality-New-USA-Seller-/113641155977">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>Micro USB cable (high quality, right angle)</td>
+    <td>$7.95</td>
+    <td><a href="https://www.ebay.com/itm/280910311194">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>Shielded power cable (4 core) for servo driver to servo motor</td>
+    <td>$2 per metre</td>
+    <td><a href="https://www.helukabel.com/us/products/f-cy-jz-f-cy-oz-opc-STD_16320.html">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>EMI Filter</td>
+    <td>$8</td>
+    <td><a href="https://www.amazon.com/Aodesy-Socket-Panel-Filter-JS01-10A-T/dp/B07GBBMQB5">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href="">Link</a></td>
+    <td>Ferrite bead</td>
+    <td>$25</td>
+    <td><a href="https://www.digikey.co.za/product-detail/en/globtek-inc/EMI-MITIGATION-KIT1/1939-EMI-MITIGATION-KIT1-ND/11201345">Link</a></td>
   </tr>
 </tbody>
 </table>
