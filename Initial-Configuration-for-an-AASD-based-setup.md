@@ -55,7 +55,7 @@ Follow these steps to configure your wheelbase with the Configurator app:
 20. Now you should be able to turn the wheel in either direction and the Spring effect will pull the wheel back towards center if you let it go. Try this and confirm that your wheel is working in “Desktop Mode”.
 21. At this point your wheel may pull back towards center with the Spring effect, but your wheel will not “settle” in the center point. You may feel a “notch” at the center point that pushes your wheel away from center. This is fine and it disappears once a game takes over force feedback.
 
-    a. If you want to fix this, you can reduce Pn188 from the initial value of 40 until you no longer feel this “notch” at the center point. You may need to take this down as low as 10. But you will see an impact in the Overall Force and Stop Force levels that will require other adjustments. Best to just leave this as is.
+     a. If you want to fix this, you can reduce Pn188 from the initial value of 40 until you no longer feel this “notch” at the center point. You may need to take this down as low as 10. But you will see an impact in the Overall Force and Stop Force levels that will require other adjustments. Best to just leave this as is.
 
 22. If the above is working, your controller is now able to correctly pass force feedback instructions to your servo drive and to the motor.
 23. Before launching a game, go to the Windows Control Panel > Game Controllers and confirm that the VNMSim is visible, and that the X Axis changes as you turn the wheel.
