@@ -11,7 +11,7 @@
 ### Starting Your Build
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
-[Select Your Build Path]()
+[Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
 
 [AASD Servo Driver and Motor Build]()
 ### VNM Wheel Configurator
