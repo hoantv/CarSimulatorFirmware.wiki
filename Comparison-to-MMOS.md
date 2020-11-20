@@ -2,7 +2,7 @@ If you are currently running MMOS, Simucube, OSW or the like, VNM is fast becomi
 
 Comparison to MMOS:
 
-'<table class="tg" style="undefined;table-layout: fixed; width: 704px">
+`<table class="tg" style="undefined;table-layout: fixed; width: 704px">
 <colgroup>
 <col style="width: 371px">
 <col style="width: 162px">
@@ -47,4 +47,4 @@ Comparison to MMOS:
     <td class="tg-2fdn">Rich feature roadmap</td>
   </tr>
 </tbody>
-</table>'
+</table>`
