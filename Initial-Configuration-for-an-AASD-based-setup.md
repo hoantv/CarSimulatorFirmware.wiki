@@ -21,9 +21,7 @@ Follow these steps to configure your wheelbase with the Configurator app:
 
      b. Frequency: 16.8 kHz
 
-     c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4).
-
-          i. If your motor’s encoder’s CPR value is 10 000, set PPR to 2500.
+     c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.
 
      d. Deselect Absolute Encoder (not implemented yet).
 
