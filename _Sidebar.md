@@ -25,6 +25,8 @@
 [Build Guide: TDD v2.0 Board](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-TDD-v2.0-Board)
 
 [Managing EMI (Interference)](https://github.com/hoantv/CarSimulatorFirmware/wiki/Managing-EMI-(Interference))
+
+[Important Notes for Building the AASD Wheelbase](https://github.com/hoantv/CarSimulatorFirmware/wiki/Important-Notes-for-Building-the-AASD-Wheelbase)
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
