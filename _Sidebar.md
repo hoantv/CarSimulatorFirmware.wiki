@@ -34,7 +34,7 @@
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
-[Initial Configuration]()
+[Initial Configuration for an AASD-Based Setup](https://github.com/hoantv/CarSimulatorFirmware/wiki/Initial-Configuration-for-an-AASD-based-setup)
 ## Game-Specific Config
 [Assetto Corsa]()
 
