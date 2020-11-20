@@ -1,5 +1,5 @@
 # CAUTION:
-Direct Drive wheels are dangerous and can cause serious injuries. Please be cautious and apply all necessary safety measures when operating. We cannot accepts any risk for damage caused when using the VNM Wheel Firmware.
+**Direct Drive wheels are dangerous and can cause serious injuries. Please be cautious and apply all necessary safety measures when operating. We cannot accepts any risk for damage caused when using the VNM Wheel Firmware.**
 
 ### Safety tips:
 * Keep your hands and other objects clear when disengaging the Estop button.
