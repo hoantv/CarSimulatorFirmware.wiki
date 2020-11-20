@@ -48,3 +48,10 @@ Comparison to MMOS:
   </tr>
 </tbody>
 </table>
+
+VNM Wheel Firmware is in continuous development with new features being added regularly and bug-fixes released continuously. There is an active community on Discord with direct involvement from the developers. The Discord channel can be accessed at https://discord.gg/NKGa5xZG.
+
+The feature roadmap for VNM Wheel Firmware includes:
+* Display firmware config in LCD on-device
+* Support for load cell pedals with high resolution and  frequency
+* Absolute encoder support
