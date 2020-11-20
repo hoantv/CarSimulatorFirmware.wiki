@@ -1,4 +1,4 @@
-To get started, go to What is VNM Wheelbase Firmware?
+To get started, go to [What is VNM Wheelbase Firmware?](https://github.com/hoantv/CarSimulatorFirmware/wiki/What-is-VNM-Wheelbase-Firmware%3F)
 
 Or select a page in the menu.
 
