@@ -26,6 +26,8 @@
 
 [Managing EMI (Interference)](https://github.com/hoantv/CarSimulatorFirmware/wiki/Managing-EMI-(Interference))
 
+[AASD Servo Drive Parameter Configuration and Calibration](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Drive-Parameter-Configuration-and-Calibration)
+
 [Important Notes for Building the AASD Wheelbase](https://github.com/hoantv/CarSimulatorFirmware/wiki/Important-Notes-for-Building-the-AASD-Wheelbase)
 ## VNM Wheel Configurator
 [Functionality Overview]()
