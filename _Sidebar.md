@@ -8,7 +8,7 @@
 [Compatible Controller Devices](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Controller-Devices)
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
-### Getting Started
+### Starting Your Build
 [Skills and Equipment Required]()
 
 [Select Your Build Path]()
