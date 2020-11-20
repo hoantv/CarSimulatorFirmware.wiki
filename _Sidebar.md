@@ -19,6 +19,10 @@
 [Recommended Purchase List](https://github.com/hoantv/CarSimulatorFirmware/wiki/Recommended-Purchase-List)
 
 [Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
+
+[TDD v2.0 Board: Required Alteration to Run VNM Wheel Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/TDD-v2.0-Board---Required-Alteration-to-Run-VNM-Wheel-Firmware)
+
+[]()
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
