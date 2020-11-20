@@ -4,4 +4,53 @@ The only other part required (besides wiring and EMI management parts) is the co
 
 ## Recommended Purchase List
 
+<table style="undefined;table-layout: fixed; width: 704px">
+<colgroup>
+<col style="width: 371px">
+<col style="width: 162px">
+<col style="width: 171px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Part</th>
+    <th>Price</th>
+    <th>Link</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Servo motor with matched AASD driver
+130ST-M15015 220V 2.3kW 1500RPM 15Nm
+</td>
+    <td>$317.50 + shipping ($150+)</td>
+    <td>[Link](https://www.aliexpress.com/item/32853791748.html)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</tbody>
+</table>
+
 \* As of November 2020, the Thanos TDD boards are not readily available. They are being released in batches of 50 every few weeks. Thanos is ramping up production to ensure stock availability. Sign up for an availability notification on Tindie and monitor the Thanos Discord channel (https://discord.gg/kr7zS7nQ) to stay informed about availability.
