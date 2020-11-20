@@ -15,7 +15,8 @@
 
 [Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
 
-[Build Guide: AASD Servo Driver and Motor](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-AASD-Servo-Driver-and-Motor)
+### AASD Servo Driver and Motor
+[Recommended Purchase List]()
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
