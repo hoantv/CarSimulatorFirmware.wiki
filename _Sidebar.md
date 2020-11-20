@@ -7,3 +7,10 @@
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 ***
 [Safety Warning](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning)
+***
+### Getting Started
+[Skills and Equipment Required]()
+[Select Your Build Path]()
+***
+### Support
+[Support Channels]()
