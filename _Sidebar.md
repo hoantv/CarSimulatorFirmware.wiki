@@ -30,3 +30,8 @@
 [F1 2020]()
 ### Support
 [Support Channels]()
+### FAQ & Troubleshooting
+[]()
+
+[]()
+### [Terminology]()
