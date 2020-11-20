@@ -28,6 +28,8 @@
 
 [AASD Servo Drive Parameter Configuration and Calibration](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Drive-Parameter-Configuration-and-Calibration)
 
+[AASD Servo Driver Parameters and Functions](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Driver-Parameters-and-Functions)
+
 [Important Notes for Building the AASD Wheelbase](https://github.com/hoantv/CarSimulatorFirmware/wiki/Important-Notes-for-Building-the-AASD-Wheelbase)
 ## VNM Wheel Configurator
 [Functionality Overview]()
