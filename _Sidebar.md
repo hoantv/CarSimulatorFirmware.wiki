@@ -3,7 +3,7 @@
 
 [Comparison to MMOS](https://github.com/hoantv/CarSimulatorFirmware/wiki/Comparison-to-MMOS)
 ## Safety
-[Safety Warning](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning)
+[Safety Warning & Tips](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning-&-Tips)
 ## VNM Wheel Firmware
 [Compatible Controller Devices](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Controller-Devices)
 
