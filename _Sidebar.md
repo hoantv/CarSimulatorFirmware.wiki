@@ -4,11 +4,13 @@
 [Comparison to MMOS](https://github.com/hoantv/CarSimulatorFirmware/wiki/Comparison-to-MMOS)
 ### Safety
 [Safety Warning](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning)
-### Firmware Compatibility
+### VNM Wheel Firmware
 [Compatible Controller Devices](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Controller-Devices)
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
-### Starting Your Build
+
+[Flashing the Firmware]
+### Build Your Wheelbase
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
 [Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
