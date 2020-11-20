@@ -15,16 +15,26 @@ Follow these steps to configure your wheelbase with the Configurator app:
 
 1. Go to Setup > Preferences, and disable “Enable Encoder Position Correction”. Click OK.
 
-2. Go to the Hardware tab and select the following
+2. Go to the Hardware tab and select the following:
+
      a. Mode: PWM & Dir
+
      b. Frequency: 16.8 kHz
+
      c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4).
+
           i. If your motor’s encoder’s CPR value is 10 000, set PPR to 2500.
+
      d. Deselect Absolute Encoder (not implemented yet).
+
      e. Select Use Z Index.
+
      f. Deselect Reverse Encoder.
+
      g. Set the PID Controller settings as in the image below.
+
      h. Click Apply save the settings to your controller device (temporary memory).
+
      i. Click Save to write the settings to your controller device’s EEPROM (permanent memory).
 
 3. Display Dn017 on the AASD servo drive.
@@ -46,7 +56,9 @@ Follow these steps to configure your wheelbase with the Configurator app:
 19. Again on the Base tab, switch on the Spring User Effect, setting the Force to halfway and the Gain to about 10%. Click Apply.
 20. Now you should be able to turn the wheel in either direction and the Spring effect will pull the wheel back towards center if you let it go. Try this and confirm that your wheel is working in “Desktop Mode”.
 21. At this point your wheel may pull back towards center with the Spring effect, but your wheel will not “settle” in the center point. You may feel a “notch” at the center point that pushes your wheel away from center. This is fine and it disappears once a game takes over force feedback.
+
      a. If you want to fix this, you can reduce Pn188 from the initial value of 40 until you no longer feel this “notch” at the center point. You may need to take this down as low as 10. But you will see an impact in the Overall Force and Stop Force levels that will require other adjustments. Best to just leave this as is.
+
 22. If the above is working, your controller is now able to correctly pass force feedback instructions to your servo drive and to the motor.
 23. Before launching a game, go to the Windows Control Panel > Game Controllers and confirm that the VNMSim is visible, and that the X Axis changes as you turn the wheel.
 24. You are now ready to fire up a game and test your wheel 
