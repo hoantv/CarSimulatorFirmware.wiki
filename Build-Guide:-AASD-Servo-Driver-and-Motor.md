@@ -14,7 +14,7 @@ The only other part required (besides wiring and EMI management parts) is the co
   <tr>
     <th>Part</th>
     <th>Price</th>
-    <th>Link</th>
+    <th></th>
   </tr>
 </thead>
 <tbody>
@@ -26,29 +26,46 @@ The only other part required (besides wiring and EMI management parts) is the co
     <td><a href="https://www.aliexpress.com/item/32853791748.html">Link</a></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>STM32F407G-DISC1
+or
+Thanos TDD Board*
+</td>
+    <td>$23
+
+$99
+</td>
+    <td><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F407G-DISC1/5824404">Link</a><br><br>
+<a href="https://www.tindie.com/products/tronicgr/tdd-micro-direct-drive-wheel-controller/">Link</a></td>
   </tr>
   <tr>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href="">Link</a></td>
   </tr>
   <tr>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href="">Link</a></td>
   </tr>
   <tr>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href="">Link</a></td>
   </tr>
   <tr>
     <td></td>
     <td></td>
+    <td><a href="">Link</a></td>
+  </tr>
+  <tr>
     <td></td>
+    <td></td>
+    <td><a href="">Link</a></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td><a href="">Link</a></td>
   </tr>
 </tbody>
 </table>
