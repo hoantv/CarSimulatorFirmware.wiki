@@ -9,7 +9,7 @@
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 
-[Flashing the Firmware]()
+[Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
 ### Build Your Wheelbase
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
