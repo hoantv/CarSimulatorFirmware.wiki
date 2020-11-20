@@ -56,4 +56,4 @@ The feature roadmap for VNM Wheel Firmware includes:
 * Support for load cell pedals with high resolution and  frequency
 * Absolute encoder support
 * Configure the servo driver from the GUI
-* Add button support for a button box/wheel
+* Button support for a button box/wheel
