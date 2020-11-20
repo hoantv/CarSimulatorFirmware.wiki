@@ -10,17 +10,17 @@
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 
 [Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
-### Build Your Wheelbase
+## Build Your Wheelbase
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
 [Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
 
 [Build Guide: AASD Servo Driver and Motor](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-AASD-Servo-Driver-and-Motor)
-### VNM Wheel Configurator
+## VNM Wheel Configurator
 [Functionality Overview]()
 
 [Initial Configuration]()
-### Game-Specific Config
+## Game-Specific Config
 [Assetto Corsa]()
 
 [Dirt Rally 2.0]()
@@ -30,10 +30,10 @@
 [rFactor 2]()
 
 [F1 2020]()
-### Support
+## Support
 [How to Get Support](https://github.com/hoantv/CarSimulatorFirmware/wiki/Support-Channels)
-### FAQ & Troubleshooting
+## FAQ & Troubleshooting
 []()
 
 []()
-### [Terminology]()
+## [Terminology]()
