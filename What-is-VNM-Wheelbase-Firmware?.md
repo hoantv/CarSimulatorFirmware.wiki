@@ -1,5 +1,3 @@
-# What is VNM Wheelbase Firmware?
-
 VNM Wheelbase Firmware makes a direct drive wheel possible at a fraction of the cost of a factory-built direct drive setup.
 
 The firmware is an STM32-based firmware package with an accompanying Windows configurator app. The configurator app is used to make setup changes to the wheelbase (i.e. select force feedback profile, change individual force feedback settings, center the wheel, etc.).
