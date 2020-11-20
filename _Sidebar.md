@@ -5,3 +5,5 @@
 [Compatible Controller Devices](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Controller-Devices)
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
+***
+[Safety Warning](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning)
