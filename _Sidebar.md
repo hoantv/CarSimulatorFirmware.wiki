@@ -22,7 +22,7 @@
 
 [TDD v2.0 Board: Required Alteration to Run VNM Wheel Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/TDD-v2.0-Board:-Required-Alteration-to-Run-VNM-Wheel-Firmware)
 
-[]()
+[Build Guide: TDD v2.0 Board](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-TDD-v2.0-Board)
 ## VNM Wheel Configurator
 [Functionality Overview]()
 
