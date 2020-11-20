@@ -33,7 +33,7 @@ Comparison to MMOS:
   </tr>
   <tr>
     <td class="tg-2fdn">Force Feedback Frequency Supported</td>
-    <td class="tg-2fdn">Up to xxx Hz</td>
+    <td class="tg-2fdn">Up to ? Hz</td>
     <td class="tg-2fdn">2500 Hz to 30 kHz</td>
   </tr>
   <tr>
