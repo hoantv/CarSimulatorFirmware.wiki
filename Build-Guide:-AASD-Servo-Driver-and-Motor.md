@@ -19,19 +19,19 @@ The only other part required (besides wiring and EMI management parts) is the co
 </thead>
 <tbody>
   <tr>
-    <td>Servo motor with matched AASD driver
+    <td>Servo motor with matched AASD driver<br>
 130ST-M15015 220V 2.3kW 1500RPM 15Nm
 </td>
     <td>$317.50 + shipping ($150+)</td>
     <td><a href="https://www.aliexpress.com/item/32853791748.html">Link</a></td>
   </tr>
   <tr>
-    <td>STM32F407G-DISC1
-or
+    <td>STM32F407G-DISC1<br>
+or<br>
 Thanos TDD Board*
 </td>
-    <td>$23
-
+    <td>$23<br>
+<br>
 $99
 </td>
     <td><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F407G-DISC1/5824404">Link</a><br><br>
