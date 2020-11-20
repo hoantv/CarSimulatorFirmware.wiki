@@ -9,7 +9,7 @@
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 ### Starting Your Build
-[Skills and Equipment Required]()
+[Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
 [Select Your Build Path]()
 
