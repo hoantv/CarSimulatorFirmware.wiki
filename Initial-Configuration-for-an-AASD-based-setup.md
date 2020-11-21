@@ -20,20 +20,13 @@ Follow these steps to configure your wheelbase with the Configurator app:
 2. Go to the Hardware tab and select the following:<br>
      a. Mode: PWM & Dir<br>
      b. Frequency: 16.8 kHz<br>
-
-     c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.
-
-     d. Deselect Absolute Encoder (not implemented yet).
-
-     e. Select Use Z Index.
-
-     f. Deselect Reverse Encoder.
-
-     g. Set the PID Controller settings as in the image below.
-
-     h. Click Apply save the settings to your controller device (temporary memory).
-
-     i. Click Save to write the settings to your controller device’s EEPROM (permanent memory).
+     c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.<br>
+     d. Deselect Absolute Encoder (not implemented yet).<br>
+     e. Select Use Z Index.<br>
+     f. Deselect Reverse Encoder.<br>
+     g. Set the PID Controller settings as in the image below.<br>
+     h. Click Apply save the settings to your controller device (temporary memory).<br>
+     i. Click Save to write the settings to your controller device’s EEPROM (permanent memory).<br>
 
 3. Display Dn017 on the AASD servo drive.
 4. Keep your hands and any other objects clear from the wheelbase, and make sure the wheelbase motor is safely secured to a heavy desk (or rig).
