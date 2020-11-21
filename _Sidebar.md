@@ -47,8 +47,5 @@
 [F1 2020]()
 ## Support
 [How to Get Support](https://github.com/hoantv/CarSimulatorFirmware/wiki/Support-Channels)
-## FAQ & Troubleshooting
-[]()
-
-[]()
+## [FAQ & Troubleshooting]()
 ## [Terminology]()
