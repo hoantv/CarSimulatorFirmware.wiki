@@ -13,20 +13,22 @@ Make sure your setup is in the following state before continuing:
 
 Follow these steps to configure your wheelbase with the Configurator app:
 
-1. Go to Setup > Preferences, and disable “Enable Encoder Position Correction”. Click OK.
+1. Go to _Setup_ > _Preferences_, and disable “Enable Encoder Position Correction”. Click OK.
 
 ![Disable Encoder Position Correction](https://i.ibb.co/x71dSFY/disable-encoder-position-correction.png)
 
-2. Go to the Hardware tab and select the following:<br>
-     a. Mode: PWM & Dir<br>
-     b. Frequency: 16.8 kHz<br>
-     c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.<br>
-     d. Deselect Absolute Encoder (not implemented yet).<br>
-     e. Select Use Z Index.<br>
-     f. Deselect Reverse Encoder.<br>
+2. Go to the _Hardware_ tab and select the following:<br>
+     a. Mode: _PWM & Dir_<br>
+     b. Frequency: _16.8 kHz_<br>
+     c. PPR: _2500_ (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.<br>
+     d. Deselect _Absolute Encoder_ (not implemented yet).<br>
+     e. Select _Use Z Index_.<br>
+     f. Deselect _Reverse Encoder_.<br>
      g. Set the PID Controller settings as in the image below.<br>
-     h. Click Apply save the settings to your controller device (temporary memory).<br>
-     i. Click Save to write the settings to your controller device’s EEPROM (permanent memory).<br>
+     h. Click _Apply_ to save the settings to your controller device (temporary memory).<br>
+     i. Click _Save_ to write the settings to your controller device’s EEPROM (permanent memory).<br>
+
+![Hardware Tab Settings for AASD](https://i.ibb.co/LQwbVFX/hardware-tab-settings-aasd.png)
 
 3. Display Dn017 on the AASD servo drive.
 4. Keep your hands and any other objects clear from the wheelbase, and make sure the wheelbase motor is safely secured to a heavy desk (or rig).
