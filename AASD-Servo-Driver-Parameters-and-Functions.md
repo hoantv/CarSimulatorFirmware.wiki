@@ -1,4 +1,4 @@
-Link to the user manual for the AASD Servo Driver: https://www.machsupport.com/forum/index.php?action=dlattach;topic=33543.0;attach=44811
+The user manual for the AASD Servo Driver can be found [here](https://www.machsupport.com/forum/index.php?action=dlattach;topic=33543.0;attach=44811).
 
 This reference table explains each of the parameters required for setup:
 
