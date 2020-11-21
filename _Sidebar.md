@@ -12,11 +12,11 @@
 [Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
 
 
-## Build Guides
+# Build Guides
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
 [Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
-### Build Guide: AASD Servo Driver and Motor
+## Build Guide: AASD Servo Driver and Motor
 [Recommended Purchase List](https://github.com/hoantv/CarSimulatorFirmware/wiki/Recommended-Purchase-List)
 
 [Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
@@ -32,11 +32,11 @@
 [AASD Servo Driver Parameters and Functions](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Driver-Parameters-and-Functions)
 
 [Important Notes for Building the AASD Wheelbase](https://github.com/hoantv/CarSimulatorFirmware/wiki/Important-Notes-for-Building-the-AASD-Wheelbase)
-## VNM Wheel Configurator
+# VNM Wheel Configurator
 [Functionality Overview]()
 
 [Initial Configuration for an AASD-Based Setup](https://github.com/hoantv/CarSimulatorFirmware/wiki/Initial-Configuration-for-an-AASD-based-setup)
-## Game-Specific Config
+# Game-Specific Config
 [Assetto Corsa]()
 
 [Dirt Rally 2.0]()
