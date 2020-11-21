@@ -1,4 +1,5 @@
-At this point you should have wired up your servo drive, the motor and the controller board (the STM32 board or a TDD board).<br>
+At this point you should have wired up your servo drive, the motor and the controller board (the STM32 board or a TDD board).
+
 Don’t power on your STM32 or TDD board yet.
 
 Follow these steps to setup the parameters of the AASD servo drive:
