@@ -44,7 +44,7 @@
 [rFactor 2]()
 
 [F1 2020]()
-## Support
+# Support
 [How to Get Support](https://github.com/hoantv/CarSimulatorFirmware/wiki/Support-Channels)
-## [FAQ & Troubleshooting](https://github.com/hoantv/CarSimulatorFirmware/wiki/FAQ-&-Troubleshooting)
-## [Terminology]()
+# [FAQ & Troubleshooting](https://github.com/hoantv/CarSimulatorFirmware/wiki/FAQ-&-Troubleshooting)
+# [Terminology]()
