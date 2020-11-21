@@ -1,22 +1,24 @@
-## Intro
+# Intro
 [What is VNM Wheelbase Firmware?](https://github.com/hoantv/CarSimulatorFirmware/wiki/What-is-VNM-Wheelbase-Firmware%3F)
 
 [Comparison to MMOS](https://github.com/hoantv/CarSimulatorFirmware/wiki/Comparison-to-MMOS)
-## Safety
+# Safety
 [Safety Warning & Tips](https://github.com/hoantv/CarSimulatorFirmware/wiki/Safety-Warning-&-Tips)
-## VNM Wheel Firmware
+# VNM Wheel Firmware
 [Compatible Controller Devices](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Controller-Devices)
 
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 
 [Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
+# VNM Wheel Configurator
+[Functionality Overview]()
 
-
+[Initial Configuration for an AASD-Based Setup](https://github.com/hoantv/CarSimulatorFirmware/wiki/Initial-Configuration-for-an-AASD-based-setup)
 # Build Guides
 [Skills and Equipment Required](https://github.com/hoantv/CarSimulatorFirmware/wiki/Skills-and-Equipment-Required)
 
 [Select Your Build Path](https://github.com/hoantv/CarSimulatorFirmware/wiki/Select-Your-Build-Path)
-## Build Guide: AASD Servo Driver and Motor
+### Build Guide: AASD Servo Driver and Motor
 [Recommended Purchase List](https://github.com/hoantv/CarSimulatorFirmware/wiki/Recommended-Purchase-List)
 
 [Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
@@ -32,10 +34,6 @@
 [AASD Servo Driver Parameters and Functions](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Driver-Parameters-and-Functions)
 
 [Important Notes for Building the AASD Wheelbase](https://github.com/hoantv/CarSimulatorFirmware/wiki/Important-Notes-for-Building-the-AASD-Wheelbase)
-# VNM Wheel Configurator
-[Functionality Overview]()
-
-[Initial Configuration for an AASD-Based Setup](https://github.com/hoantv/CarSimulatorFirmware/wiki/Initial-Configuration-for-an-AASD-based-setup)
 # Game-Specific Config
 [Assetto Corsa]()
 
