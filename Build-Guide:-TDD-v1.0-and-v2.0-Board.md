@@ -3,7 +3,7 @@ Building the setup with a TDD Board is greatly simplified versus an STM32 board 
 The build involves the following:
 
 1. Wire up an EMI filter into the AC input cable that runs from your wall plug to the AASD servo drive.
-2. Connect the AC input cable to the AASD servo drive as per the following image. Remember to connect the Earth wire too
+2. Connect the AC input cable to the AASD servo drive as per the following image. Remember to connect the Earth wire too.
 
 ![Servo Drive Power Wiring](https://www.xsimulator.net/community/attachments/screenshot_20200506-120511_gallery-jpg.72535/)
 
