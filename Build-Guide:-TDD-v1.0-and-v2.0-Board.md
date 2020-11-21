@@ -1,6 +1,8 @@
 Building the setup with a TDD Board is greatly simplified versus an STM32 board build.
 
-The build involves the following:
+The relevant [EMI management](https://github.com/hoantv/CarSimulatorFirmware/wiki/Managing-EMI-(Interference)) steps have been incorporated in the instructions below, however, refer to that page for additional information on how to manage interference.
+
+Follow these steps:
 
 1. Wire up an EMI filter into the AC input cable that runs from your wall plug to the AASD servo drive.
 2. Connect the AC input cable to the AASD servo drive as per the following image. Remember to connect the Earth wire too.
