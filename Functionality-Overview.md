@@ -1,4 +1,4 @@
-This page will be updated shortly with more information
+This page will be updated shortly with more information.
 
 # Base Tab
 
