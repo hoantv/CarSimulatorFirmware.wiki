@@ -2,7 +2,7 @@ EMI (electro-magnetic interference) is a challenge that has to be overcome by so
 
 Here are some steps you can follow to manage EMI in your setup:
 1. Install an EMI filter on the AC input cable, as described in the TDD Board v2.0 Build Guide.
-2. Replace the servo motor power cable with a shielded cable, as described above in the TDD Board v2.0 Build Guide. Ensure that the shield is properly earthed to maximise its effectiveness.
+2. Replace the servo motor power cable with a shielded cable, as described in the [TDD Board Build Guide](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-TDD-v1.0-and-v2.0-Board). Ensure that the shield is properly earthed to maximise its effectiveness.
 3. Install a ferrite bead around the U, V and W cables (not Earth) of the motor power cable close to connection to the servo drive.
 4. Run your signal cables (DB25 cable, micro USB cables) as far as possible from the motor power cable (the main source of EMI).
 5. Use high quality micro USB cables for all connections in your rig.
