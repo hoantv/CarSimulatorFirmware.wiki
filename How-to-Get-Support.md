@@ -1,7 +1,7 @@
 There are several active communities on Discord that will provide support:
 
 [HoanTV on Discord](https://discord.gg/NKGa5xZG)<br>
-(Developer of the VNM Wheel Firmware)
+(Developer of the [VNM Wheel Firmware](https://github.com/hoantv/CarSimulatorFirmware))
 
 [Thanos_Tronicgr on Discord](https://discord.gg/kr7zS7nQ)<br>
 (Designer and reseller of the Thanos TDD STM32-based boards available on [Tindie](https://www.tindie.com/products/tronicgr/tdd-micro-direct-drive-wheel-controller/))
