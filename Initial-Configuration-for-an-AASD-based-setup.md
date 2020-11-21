@@ -18,9 +18,7 @@ Follow these steps to configure your wheelbase with the Configurator app:
 ![Disable Encoder Position Correction](https://i.ibb.co/x71dSFY/disable-encoder-position-correction.png)
 
 2. Go to the Hardware tab and select the following:
-
      a. Mode: PWM & Dir
-
      b. Frequency: 16.8 kHz
 
      c. PPR: 2500 (or whatever your CPR value for your motor’s encoder is, divided by 4). So if your motor’s encoder’s CPR value is 10 000, set PPR to 2500.
