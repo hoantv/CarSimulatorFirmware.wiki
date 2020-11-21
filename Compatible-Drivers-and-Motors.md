@@ -1,4 +1,4 @@
-There are a number of driver and motor options available, differing vastly in price, accuracy and strength of feedback. These options include gear-driven, belt-driven, stepper motor and servo motor wheelbases.
+There are a number of driver and motor options available, differing vastly in price, accuracy and strength of feedback. These options include gear-driven, belt-driven, DC motor, stepper motor and servo motor wheelbases.
 
 If the driver can accept torque commands in PWM, the driver should work with the controller. The following torque command PWM configuration options are available:
 * PWM +/- (H-Bridge)
