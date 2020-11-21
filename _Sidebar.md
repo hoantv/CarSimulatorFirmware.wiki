@@ -11,7 +11,7 @@
 
 [Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
 # VNM Wheel Configurator
-[Functionality Overview]()
+[Functionality Overview](https://github.com/hoantv/CarSimulatorFirmware/wiki/Functionality-Overview)
 
 [Initial Configuration for an AASD-Based Setup](https://github.com/hoantv/CarSimulatorFirmware/wiki/Initial-Configuration-for-an-AASD-based-setup)
 # Build Guides
