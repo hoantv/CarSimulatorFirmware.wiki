@@ -1,0 +1,1 @@
+On a TDD v1.0 board, there is no simple way to cut the line from the DAC output to pin 25 of the DB25 connector, and connect pin PA4 to pin 25 of the DB25 connector. However, this can be done with some effort, but it will require some soldering and fault-finding skills.
