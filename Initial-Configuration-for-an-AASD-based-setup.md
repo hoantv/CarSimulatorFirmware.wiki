@@ -4,8 +4,8 @@ Make sure your setup is in the following state before continuing:
 
 1. AASD drive is switched on.
 2. All parameters have been set to initial values as per instructions provided [here](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Driver-Parameters-and-Functions).
-3. You have run the steps to configure your Pn190 value ([here]()).
-4. You have flashed the firmware to your controller.
+3. You have run the steps to configure your Pn190 value ([here](https://github.com/hoantv/CarSimulatorFirmware/wiki/AASD-Servo-Drive-Parameter-Configuration-and-Calibration)).
+4. You have flashed the firmware to your controller (like [this]()).
 5. Your Controller board is plugged in.
 6. The Configurator app is running and the state shows “Connected”.
 
