@@ -15,8 +15,8 @@ Configuration is straight-forward and can be done in the iRacing Simulator in th
 9. Set Damping to 0%.
 10. Set Min force to 0%.
 
+![iRacing Config](https://i.ibb.co/RYqXSwD/iracing-config.png)
+
 With an M15015 AASD motor and driver, having Overall force set to 25 in the Configurator and iRacing FFB Strength set to between 1 and 3, the force is strong and should be felt clearly. The various cars in iRacing have significantly different forces because of power steering, open wheel, etc., so play with the settings per car model until you find what works for you.
 
 There is a black box option to adjust FFB Strength in-game so that you can tweak settings on the fly. It's the bottom option in the "Graphics" black box page.
-
-![iRacing Config](https://i.ibb.co/RYqXSwD/iracing-config.png)
