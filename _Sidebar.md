@@ -41,7 +41,7 @@
 
 [Dirt Rally 2.0](https://github.com/hoantv/CarSimulatorFirmware/wiki/Dirt-Rally-2.0)
 
-[iRacing]()
+[iRacing](https://github.com/hoantv/CarSimulatorFirmware/wiki/iRacing)
 
 [rFactor 2]()
 
