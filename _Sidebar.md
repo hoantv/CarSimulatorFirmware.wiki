@@ -39,7 +39,7 @@
 # Game-Specific Config
 [Assetto Corsa]()
 
-[Dirt Rally 2.0]()
+[Dirt Rally 2.0](https://github.com/hoantv/CarSimulatorFirmware/wiki/Dirt-Rally-2.0)
 
 [iRacing]()
 
