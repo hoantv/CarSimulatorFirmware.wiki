@@ -22,6 +22,6 @@ PE11 DIR
 
 **AASD (use PWM/Dir)**
 
-[Peacemakers topic](https://www.xsimulator.net/community/threads/450-mige-direct-drive-wheel-using-mmos-and-aasd.14657/) but change PE11 to PA4
+[Peacemakers topic](https://www.xsimulator.net/community/threads/450-mige-direct-drive-wheel-using-mmos-and-aasd.14657/) and change PE11 to PA4 if you want to use built-in DAC
 
 **Mige driver's guide has not yet completed**
