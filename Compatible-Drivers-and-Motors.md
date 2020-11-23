@@ -1,3 +1,5 @@
-Almost AC servo driver that supports torque, can use this firmware. Check with the suppliers about this mode, read its manual carefully before purchasing.
-Some AC servo driver's manufactures were tested by us: Mige, AASD, Teco, Delta.
+Almost AC servo driver with incremental encoder that supports torque, can use this firmware. Check with the suppliers about this mode, read its manual carefully before purchasing.
+Some AC servo driver's manufactures were tested by us: Mige, AASD, Teco, Delta (Teco and Delta are quite expensive. Mige and AASD is less expensive).
+The higher encoder, the better force feed back. So we recommend encoder resolution as high as possible.
+Currently the firmware is support fully for Mige servo (we choose it because it has low interference when we test), config driver without touching to the driver, so you can put all electricity in one box (that will make safer for users).
 
