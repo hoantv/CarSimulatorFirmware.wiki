@@ -1,10 +1,18 @@
-This is the completed force feedback controller for industrial AC servo driver. It is fully supported by the VNM wheelbase firmware:
-- Isolate ac servo driver with STM32 preventing to interference (that breaks the STM32 MCU).
-- Options:
-  + 24 bit analogs ADC
-  + 3 load cell Loadcell
-  + Communicate with AC servo driver without touching to it :) (to set parameter, monitor servo)
-  + Display configuration of LCD.
-  + Buttons
+Images hasn't been implemented yet. Connection as the following:
+1. Encoders:
+  A+ -> pin 1 opto
+  A- -> Pin 2 opto
+  Pin 3 -> GND STM32
+  PIN 4 -> Pull up 5v stm32
 
-It is in development phase, will be release soon.
+same as B+, B-, Z+, Z-
+
+2. DAC
+2.1. Mige (use PWM+-)
+ Pin 19 -> PA4
+ Pin 20 -> PA5
+ Pin 23 -> GND 
+2.2. AASD (use PWM/Dir)
+ Pin 25 -> PA4
+ Pin 13 -> GND
+ DI 7 -> PE11
