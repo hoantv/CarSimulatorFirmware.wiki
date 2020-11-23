@@ -11,16 +11,16 @@ same as B+, B-, Z+, Z-
 
 2.1. Mige (use PWM+-)
 
- Pin 19 -> PA4
+   Pin 19 -> PA4
 
- Pin 20 -> PA5
+   Pin 20 -> PA5
 
- Pin 23 -> GND 
+   Pin 23 -> GND 
 
 2.2. AASD (use PWM/Dir)
 
- Pin 25 -> PA4
+   Pin 25 -> PA4
 
- Pin 13 -> GND
+   Pin 13 -> GND
 
- DI 7 -> PE11
+   DI 7 -> PE11
