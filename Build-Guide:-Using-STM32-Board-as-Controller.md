@@ -1,11 +1,8 @@
 Images hasn't been implemented yet. Connection as the following:
 1. Encoders:
-  A+ -> pin 1 opto
-  A- -> Pin 2 opto
-  Pin 3 -> GND STM32
-  PIN 4 -> Pull up 5v stm32
-
-same as B+, B-, Z+, Z-
+  A+ -> PA0
+  B+ -> PA1
+  Z+ -> PA2
 
 2. Built-in DAC
 
