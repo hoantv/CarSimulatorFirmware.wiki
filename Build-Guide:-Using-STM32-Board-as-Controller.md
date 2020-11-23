@@ -1,7 +1,10 @@
 Images hasn't been implemented yet. Connection as the following:
 1. Encoders:
+
   A+ -> PA0
+
   B+ -> PA1
+
   Z+ -> PA2
 
 2. Built-in DAC
