@@ -24,3 +24,4 @@ Images hasn't been implemented yet. Connection as the following:
    Pin 13 -> GND
 
    DI 7 -> PE11
+
