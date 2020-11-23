@@ -1,9 +1,7 @@
-When selecting your build path, do your research, read the documentation on this wiki, and decide which build you want to do. Options are:
-* Mige-type driver (expensive)
-* [AASD servo driver with matching motor](https://github.com/hoantv/CarSimulatorFirmware/wiki/Recommended-Purchase-List) (less expensive)
-* DC motor or Stepper motor (cheaper than AASD)
-* Belt-driven (budget build)
+When selecting your build path, do your research, read documentations from motor manufacture and the documents on this wiki, and decide which build you want to do. Options are:
+* Mige servo and its driver 10k ppr incremental encoder(15015 $390, 10010 $365) => We recommend these due to low noise that can harm your stm32 and your PC.
+* AASD servo and its driver 2.5k ppr incremental encoder (15015 $317)
+* DC motor 
+Budget starts at about $500 for an AASD build
 
-Budget starts at about $500 for an AASD build.
-
-We recommend the VNM FFB Board that is fully supported by this firmware.
+If you want a complete solution for wheelbase controller you can use our wheelbase controller for ac servo or dc motor.
