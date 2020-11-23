@@ -9,4 +9,3 @@ The STM32-based controller device is recognized as a “game controller” in Wi
 Connect to the Discord channel at https://discord.gg/NKGa5xZG.
 
 Connect to the Facebook group at https://www.facebook.com/groups/2303223886447618/.
-
