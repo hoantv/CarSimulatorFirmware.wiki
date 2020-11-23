@@ -5,7 +5,7 @@ If the driver can accept torque commands in PWM, the driver should work with the
 * PWM & Dir
 * PWM 0..50..100
 
-The most common build is a servo motor driven by a Mige-type driver (i.e. IONI driver, m13i driver, Teco driver, Delta driver, etc.). The AASD drivers that come paired with AASD servo motors are becoming more popular of late (as of November 2020).
+The most common build is a servo motor driven by a Mige-type driver (i.e. m13i driver, Teco driver, Delta driver, etc.). The AASD drivers that come paired with AASD servo motors are becoming more popular of late (as of November 2020).
 
 Link to m13i Mige-type setup: https://m.1688.com/offer/1151321894.html<br>
 Link to AASD motor and driver: https://www.aliexpress.com/item/32853791748.html
