@@ -1,4 +1,4 @@
-If you are currently running MMOS, Simucube, OSW or the like, VNM is fast becoming a viable alternative.
+If you are currently running MMOS or the like, VNM is fast becoming a viable alternative.
 
 Comparison to MMOS:
 
