@@ -10,4 +10,4 @@ The most common build is a servo motor driven by a Mige-type driver (i.e. m13i d
 Link to m13i Mige-type setup: https://m.1688.com/offer/1151321894.html<br>
 Link to AASD motor and driver: https://www.aliexpress.com/item/32853791748.html
 
-We recommend Mige driver m13i that have low interference.
+We recommend Mige driver m13i that has low interference, support 10k incremental encoder.
