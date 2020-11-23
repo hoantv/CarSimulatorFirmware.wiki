@@ -1,5 +1,5 @@
 This is the completed force feedback controller for industrial AC servo driver. It is fully supported by the VNM wheelbase firmware:
-- Isolate ac servo driver with STM32 preventing to break the STM32 MCU and interferences.
+- Isolate ac servo driver with STM32 preventing to interference (that breaks the STM32 MCU).
 - Options:
   + 24 bit analogs ADC
   + 3 load cell Loadcell
