@@ -4,4 +4,4 @@ When selecting your build path, do your research, read the documentation on this
 * DC motor or Stepper motor (cheaper than AASD)
 * Belt-driven (budget build)
 
-Budget starts at about $500 for an AASD build (using an STM32 board, not the TDD board).
+Budget starts at about $500 for an AASD build. We recommend the VNM FFB Board that is fully support by this firmware.
