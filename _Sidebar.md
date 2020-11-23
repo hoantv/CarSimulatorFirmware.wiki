@@ -23,6 +23,7 @@
 
 [Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
 
+[Build Guide: Using VNM ffb board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
 
 [Managing EMI (Interference)](https://github.com/hoantv/CarSimulatorFirmware/wiki/Managing-EMI-(Interference))
 
