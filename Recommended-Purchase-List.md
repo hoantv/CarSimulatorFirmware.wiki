@@ -25,5 +25,3 @@ List of materials for DIY
   </tr> 
 </tbody>
 </table>
-
- emergency button, high-speed optocouplers.
