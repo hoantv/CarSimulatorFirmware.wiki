@@ -6,4 +6,5 @@ This is the completed force feedback controller for industrial AC servo driver. 
   + Communicate with AC servo driver without touching to it :) (to set parameter, monitor servo)
   + Display configuration of LCD.
   + Buttons
+
 It is in development phase, will be release soon.
