@@ -19,7 +19,7 @@ Images hasn't been implemented yet. Connection as the following:
 
 2.2. AASD (use PWM/Dir)
 
-[detail in Peacemakers topic] (https://www.xsimulator.net/community/threads/450-mige-direct-drive-wheel-using-mmos-and-aasd.14657/)
+[detail in Peacemakers topic](https://www.xsimulator.net/community/threads/450-mige-direct-drive-wheel-using-mmos-and-aasd.14657/)
    Pin 25 -> PA4
 
    Pin 13 -> GND
