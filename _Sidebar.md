@@ -23,11 +23,6 @@
 
 [Build Guide: Using STM32 Board as Controller](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-Using-STM32-Board-as-Controller)
 
-[TDD v2.0 Board: Required Alteration to Run VNM Wheel Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/TDD-v2.0-Board:-Required-Alteration-to-Run-VNM-Wheel-Firmware)
-
-[TDD v1.0 Board: Required Alteration to Run VNM Wheel Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/TDD-v1.0-Board:-Required-Alteration-to-Run-VNM-Wheel-Firmware)
-
-[Build Guide: TDD v1.0 and v2.0 Board](https://github.com/hoantv/CarSimulatorFirmware/wiki/Build-Guide:-TDD-v1.0-and-v2.0-Board)
 
 [Managing EMI (Interference)](https://github.com/hoantv/CarSimulatorFirmware/wiki/Managing-EMI-(Interference))
 
