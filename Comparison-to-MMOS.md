@@ -23,7 +23,7 @@ Comparison to MMOS:
   </tr>
   <tr>
     <td class="tg-2fdn">Compliance with all Force Feedback standards</td>
-    <td class="tg-2fdn">No</td>
+    <td class="tg-2fdn">some not</td>
     <td class="tg-2fdn">Yes</td>
   </tr>
   <tr>
@@ -34,7 +34,7 @@ Comparison to MMOS:
   <tr>
     <td class="tg-2fdn">Force Feedback Frequency Supported</td>
     <td class="tg-2fdn">Up to ? Hz</td>
-    <td class="tg-2fdn">2500 Hz to 30 kHz</td>
+    <td class="tg-2fdn">1 kHz to 30 KHz (configurable)</td>
   </tr>
   <tr>
     <td class="tg-2fdn">Last Updated</td>
