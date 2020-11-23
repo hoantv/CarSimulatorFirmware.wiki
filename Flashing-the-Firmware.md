@@ -2,7 +2,6 @@ To flash the firmware, you will need the [ST-Link software](https://www.st.com/e
 
 Download the relevant files from the [Code](https://github.com/hoantv/CarSimulatorFirmware) section of this Github repository (look for the latest .hex file which is the firmware).
 
-Here is a [video guide](https://www.youtube.com/watch?v=fPXGI0l69Gg) from Thanos on how to flash the firmware to a TDD controller board.
-
 Or use [this detailed guide](https://www.st.com/resource/en/user_manual/cd00262073-stm32-stlink-utility-software-description-stmicroelectronics.pdf) if you want to know more.
 
+Video: Not yet implemented
