@@ -5,4 +5,5 @@ When selecting your build path, do your research, read the documentation on this
 * Belt-driven (budget build)
 
 Budget starts at about $500 for an AASD build.
+
 We recommend the VNM FFB Board that is fully supported by this firmware.
