@@ -53,7 +53,7 @@ VNM Wheel Firmware is in continuous development with new features being added re
 
 The feature roadmap for VNM Wheel Firmware includes:
 * load cells with high resolution and  frequency
-* 24 bit ADC
+* 24 bit mutil channel ADC
 * Angle sensors
 * Absolute encoder
 * Configure the servo driver from the GUI
