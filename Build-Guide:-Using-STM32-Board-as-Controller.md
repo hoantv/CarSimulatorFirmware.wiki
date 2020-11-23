@@ -1,5 +1,5 @@
 Images hasn't been implemented yet. Connection as the following:
-1. Encoders:
+**1. Encoders:**
 
   A+ -> PA0
 
@@ -7,7 +7,7 @@ Images hasn't been implemented yet. Connection as the following:
 
   Z+ -> PA2
 
-2. Built-in DAC
+**2. Built-in DAC**
 
 2.1. Mige (use PWM+-)
 
@@ -23,7 +23,7 @@ Mige driver's guide has not yet completed
 [detail in Peacemakers topic](https://www.xsimulator.net/community/threads/450-mige-direct-drive-wheel-using-mmos-and-aasd.14657/)
 but change PE11 to PA4
 
-3. PWM:
+**3. PWM**
 
 *  PWM+- PE9, PE11
 *  PWM/DIR:  PE9, PE11
