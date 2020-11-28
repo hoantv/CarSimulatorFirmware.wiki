@@ -10,6 +10,7 @@
 [Compatible Motors and Drivers](https://github.com/hoantv/CarSimulatorFirmware/wiki/Compatible-Drivers-and-Motors)
 
 [How to wiring](https://github.com/hoantv/CarSimulatorFirmware/wiki/How-to-wiring-correctly)
+
 [Flashing the Firmware](https://github.com/hoantv/CarSimulatorFirmware/wiki/Flashing-the-Firmware)
 # VNM Wheel Configurator
 [Functionality Overview](https://github.com/hoantv/CarSimulatorFirmware/wiki/Functionality-Overview)
