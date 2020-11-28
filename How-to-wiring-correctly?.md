@@ -3,9 +3,10 @@ Pull up with 1k resistor.
  A ------> PA0
  B ------> PA1
  Z ------> PA2
+
 **Internal DAC**
 
-1. PA4 for using one analog(PWM/DIR, 0..50..100)
+1. PA4 for using one analog(PWM/DIR, 0..50..100), PE11 use as DIR with PWM/DIR mode
 
 2. PA4, PA5 for using 2 analog(PWM+-)
 
