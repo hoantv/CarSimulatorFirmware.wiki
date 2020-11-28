@@ -22,7 +22,7 @@ This reference table explains each of the parameters required for setup:
     <td>Pn001</td>
     <td>Motor code</td>
     <td>Don’t change   </td>
-    <td>This is the specific code for the motor that came paired with your driver. If you need to set this value (you should have to), refer to page 46 of the user manual linked below to find the motor code of your motor.</td>
+    <td>This is the specific code for the motor that came paired with your driver. If you need to set this value (you should not have to), refer to page 46 of the user manual linked below to find the motor code of your motor.</td>
   </tr>
   <tr>
     <td>Pn002</td>
