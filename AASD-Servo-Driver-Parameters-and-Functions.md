@@ -22,13 +22,13 @@ This reference table explains each of the parameters required for setup:
     <td>Pn001</td>
     <td>Motor code</td>
     <td>Don’t change   </td>
-    <td>This is the specific code for the motor that came paired with your driver. If you need to set this value (you should not have to), refer to page 46 of the user manual linked below to find the motor code of your motor.</td>
+    <td>This is the specific code for the motor that came paired with your driver. If you need to set this value (you should not have to), refer to page 46 of the user manual linked above to find the motor code of your motor.</td>
   </tr>
   <tr>
     <td>Pn002</td>
     <td>Control mode</td>
     <td>0<br></td>
-    <td>“0” is torque mode (see page 47 of the user manual linked below). You should not need to change this parameter.</td>
+    <td>“0” is torque mode (see page 47 of the user manual linked above). You should not need to change this parameter.</td>
   </tr>
   <tr>
     <td>Pn003<br></td>
@@ -46,7 +46,7 @@ This reference table explains each of the parameters required for setup:
     <td>Pn051<br></td>
     <td>The motor running top speed limit</td>
     <td>1500<br></td>
-    <td>This is the rated top speed of the motor based on the motor specs (see page 46 of the user manual linked below). You should not need to change this parameter.<br></td>
+    <td>This is the rated top speed of the motor based on the motor specs (see page 46 of the user manual linked aboev). You should not need to change this parameter.<br></td>
   </tr>
   <tr>
     <td>Pn053</td>
