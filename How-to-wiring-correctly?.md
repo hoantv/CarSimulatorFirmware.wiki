@@ -4,19 +4,33 @@ Pull up with 1k resistor.
  B ------> PA1
  Z ------> PA2
 **Internal DAC**
+
 1. PA4 for using one analog(PWM/DIR, 0..50..100)
+
 2. PA4, PA5 for using 2 analog(PWM+-)
+
 **PWM**
+
 1. PE9 for using one PWM(PWM/DIR, 0..50..100), PE11 is DIR with PWM/DIR mode.
+
 2. PE9, PE11 for using 2 analog(PWM+-)
+
 **Analog**
+
 not yet impletmented
+
 **Button**
+
 not yet impletmented
+
 **LCD**
+
 not yet impletmented
+
 **Interact with AC servo**
+
 not yet impletmented
+
 **IMPORTANCE**
 
  You must isolate your encoder and your servo by using optocoupler if you use AC servo, for example with PC817:
