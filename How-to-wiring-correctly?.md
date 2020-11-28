@@ -1,6 +1,5 @@
 **IMPORTANCE**
  You must isolate your encoder and your servo by using optocoupler if you use AC servo, for example with PC817:
-
                                                     5V (STM32)
                                                      |
                                                      |
