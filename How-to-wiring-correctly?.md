@@ -1,8 +1,9 @@
 **Encoder**
 Pull up with 1k resistor.
- A ------> PA0
- B ------> PA1
- Z ------> PA2
+
+` A ------> PA0`
+ `B ------> PA1`
+ `Z ------> PA2`
 
 **Internal DAC**
 
