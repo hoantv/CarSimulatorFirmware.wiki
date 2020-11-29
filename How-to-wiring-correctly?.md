@@ -39,7 +39,7 @@ not yet impletmented
                                                     5V (STM32)
                                                      |
                                                      |
-                                                R1000
+                                                   R1000
                                                      |
                                                      |
  A +  —-R330---> PIN1 PC817 ------------PIN4 PC817 ----------------> PA0
