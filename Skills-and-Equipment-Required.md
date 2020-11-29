@@ -1,4 +1,4 @@
-If you wana make a DIY wheelbase, you will need some equipment, skills and experience.
+If you want to make a DIY wheelbase, you will need some equipment, skills and experience.
 
 * Soldering equipment and some experience.
 * Patience and willingness to do some research.
