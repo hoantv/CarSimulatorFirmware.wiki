@@ -49,7 +49,7 @@ Comparison to MMOS:
 </tbody>
 </table>
 
-VNM Wheel Firmware is in continuous development with new features being added regularly and bug-fixes released continuously. There is an active community on Discord with direct involvement from the developers. The Discord channel can be accessed at https://discord.gg/NKGa5xZG.
+VNM Wheel Firmware is in continuous development with new features being added regularly and bug-fixes released continuously. There is an active community on Discord with direct involvement from the developers. The [Discord channel](https://discord.gg/NKGa5xZG) can be accessed for assistance.
 
 The feature roadmap for VNM Wheel Firmware includes:
 * load cells with high resolution and  frequency
