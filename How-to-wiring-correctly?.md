@@ -39,13 +39,13 @@ not yet impletmented
                                                     5V (STM32)
                                                      |
                                                      |
-                                                |Resitor 1K|
+                                                |R1000|
                                                      |
                                                      |
- A +  ----> PIN1 PC817 ------------PIN4 PC817 ----------------> PA0
+ A +  —-R330---> PIN1 PC817 ------------PIN4 PC817 ----------------> PA0
 
 
- A -  ----> PIN1 PC817 ------------PIN3 PC817 ----------------> GND (STM32).
+ A -  —-R330---> PIN1 PC817 ------------PIN3 PC817 ----------------> GND (STM32).
 
 Same as B+/B- and Z+/Z-
 ```
