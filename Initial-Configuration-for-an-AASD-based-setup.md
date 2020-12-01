@@ -13,9 +13,9 @@ Make sure your setup is in the following state before continuing:
 
 Follow these steps to configure your wheelbase with the Configurator app:
 
-1. Go to _Setup_ > _Preferences_, and disable “Enable Encoder Position Correction”. Click OK.
+1. Go to _Setup_ > _Preferences_, and click “Enable Encoder Position Correction”. Click OK.
 
-![Disable Encoder Position Correction](https://i.ibb.co/x71dSFY/disable-encoder-position-correction.png)
+
 
 2. Go to the _Hardware_ tab and select the following:<br>
      a. Mode: _PWM & Dir_<br>
