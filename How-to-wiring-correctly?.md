@@ -5,6 +5,7 @@ Pull up with 1k resistor.
  `B ------> PA1`
  `Z ------> PA2`
 
+Check the direction of the wheel on debug tab. When it turns left, xAxis descrease and vice versa. If not, exchange Pa0 and pa1
 **Internal DAC**
 
 1. PA4 for using one analog(PWM/DIR, 0..50..100), PE11 use as DIR with PWM/DIR mode
