@@ -1,4 +1,5 @@
 **Encoder**
+
 Pull up with 1k resistor.
 
 ```A ------> PA0
