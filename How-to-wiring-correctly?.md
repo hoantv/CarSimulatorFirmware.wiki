@@ -1,9 +1,9 @@
 **Encoder**
 Pull up with 1k resistor.
 
-` A ------> PA0`
- `B ------> PA1`
- `Z ------> PA2`
+```A ------> PA0
+ B ------> PA1
+ Z ------> PA2```
 
 Check the direction of the wheel on debug tab. When it turns left, xAxis descrease and vice versa. If not, exchange Pa0 and pa1
 **Internal DAC**
