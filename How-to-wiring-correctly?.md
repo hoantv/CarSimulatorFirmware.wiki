@@ -2,7 +2,8 @@
 
 Pull up with 1k resistor.
 
-```A ------> PA0
+```
+ A ------> PA0
  B ------> PA1
  Z ------> PA2```
 
