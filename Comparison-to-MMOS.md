@@ -51,7 +51,7 @@ Comparison to MMOS:
 
 VNM Wheel Firmware is in continuous development with new features being added regularly and bug-fixes released continuously. There is an active community on Discord with direct involvement from the developers. The [Discord channel](https://discord.gg/NKGa5xZG) can be accessed for assistance.
 
-The feature roadmap for VNM Wheel Firmware includes:
+The feature roadmap for VNM Wheelbase Firmware includes:
 * load cells with high resolution and  frequency
 * 24 bit mutil channel ADC
 * Angle sensors
