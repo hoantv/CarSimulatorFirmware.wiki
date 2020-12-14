@@ -62,5 +62,11 @@
 
 - Reverse force: Some game it send reverse force to wheelbase. Instead of changing a config file, you can reverse it on GUI.
 
+- Overall: It is a gain of total force. the lower gain, the lower ffb.
+
+https://i.ibb.co/WHTMfPr/game-effect.png
+
+
+
 
 
