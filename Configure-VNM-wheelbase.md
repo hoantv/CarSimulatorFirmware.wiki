@@ -1,3 +1,5 @@
+**A. Configuration**
+
 **1. Hardware config**
 
 ![Hardware Tab](https://i.ibb.co/8YGrcRG/hardware-config.png)
@@ -11,6 +13,7 @@
 
  - Enter Encoder Pulse per revolution (PPR not CPR)
  - ignore "absolute encoder"- not yet implemented.
+ - Zindex if encoder has zindex, check zindex
  - reverse Encoder if the Xaxis moves opposite to wheel's direction.
 
 **1.3. FFB Frequency**
@@ -77,6 +80,27 @@
 
 - If you want a desktop effect (play when no effect from game), you can enable them here.
 
+**2.7 Save**
+ - choose profile (there are 5 profiles)
+ - Click apply
+ - click save
+**B. Calibration**
+
+**1. Testing encoder**
+
+ - Move the wheel from max left -> max right => in debug tab, X value run from -100000 to 100000 => if not, wrong wiring with encoder.
+
+ - Does the wheel direction as the same steering wheel, if not, exchange encoder A and B instead of reverse encoder.
+
+**2. Check FFB direction**
+
+ - Enable spring user effect -> apply.
+ - Turn the wheel if there is a force prevent you move the wheel -> correct wiring with Hbride (with Pulse dir need to change PN191 with AASD)
+or you can use wheelcheck to test (spring, cycle)
+
+**3. Calibation**
+ - After step1, 2 are ok. click calibration. It will turn left -> turn righ -> turn to the center.
 
 
+https://youtu.be/0oquFnVj1pY
 
