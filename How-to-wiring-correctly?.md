@@ -1,4 +1,5 @@
-**You must connect as bellow to make the firmware work properly.**
+**IMPORTANCE: You must connect as bellow to make the firmware work properly.**
+
 **Encoder**
 
 Pull up with 1k resistor.
