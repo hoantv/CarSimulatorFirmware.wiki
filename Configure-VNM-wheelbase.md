@@ -64,7 +64,9 @@
 
 - Overall: It is a gain of total force. the lower gain, the lower ffb.
 
-![Game effect] (https://i.ibb.co/WHTMfPr/game-effect.png)
+![Game effect](https://i.ibb.co/WHTMfPr/game-effect.png)
+
+- click to the arrow on game effect, it will display all gain for each effect. you can adjust the gains as you like. share them to other :).
 
 
 
