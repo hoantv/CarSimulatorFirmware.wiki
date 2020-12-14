@@ -68,6 +68,14 @@
 
 - click to the arrow on game effect, it will display all gain for each effect. you can adjust the gains as you like. share them to other :).
 
+**2.5 Wheel animation**
+
+- It display the angle and direction of the wheel. Turn off if you dont use (sometimes it make a lag on GUI)
+
+
+**2.6 User effect**
+
+- If you want a desktop effect (play when no effect from game), you can enable them here.
 
 
 
