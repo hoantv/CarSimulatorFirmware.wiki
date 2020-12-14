@@ -64,7 +64,7 @@
 
 - Overall: It is a gain of total force. the lower gain, the lower ffb.
 
-!Game effect (https://i.ibb.co/WHTMfPr/game-effect.png)
+![Game effect] (https://i.ibb.co/WHTMfPr/game-effect.png)
 
 
 
