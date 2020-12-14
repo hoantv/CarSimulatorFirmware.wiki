@@ -47,12 +47,20 @@
   The filters were you to make ffb smoother. The lower value, the smoother ffb, the smaller ffb. Adjust values when you think it is good :).
 
  - Overall filter: apply filter for total force
+
  - damper: apply filter for damper effect
+
  - friction: apply filter for friction effect
+
  - inertia: apply filter for inertia effect
+
  - Q, gain (try adjust to recommend me the value).
 
- 
+**2.4 Game Effect**
+
+- FFB telemetry: instead of ffb via direct input. wheelbase use telemetry data to play ffb - not yet implement.
+
+- Reverse force: Some game it send reverse force to wheelbase. Instead of changing a config file, you can reverse it on GUI.
 
 
 
