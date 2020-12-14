@@ -18,3 +18,7 @@
  - Based on you encoder resolution, low encoder resolution -> low ffb freq and vise versa (Try one by one to see the difference)
 
 **1.4. Other (Ignore)**-not yet implemented.
+
+**1.5. Save data**
+- Click apply
+- Click save
