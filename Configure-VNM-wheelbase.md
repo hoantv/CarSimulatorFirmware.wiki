@@ -20,5 +20,39 @@
 **1.4. Other (Ignore)**-not yet implemented.
 
 **1.5. Save data**
+
 - Click apply
 - Click save
+
+**2. wheelbase configuration**
+
+![Base Tab](https://i.ibb.co/71rxrSn/wheelbase.png)
+
+**2.1. Steering Angle**
+
+ - you can adjust steering angle by entering angle number or moving the slider.
+
+ - Centering: turn the wheel at centering and click "centerize" (do later)
+
+ - Calibrate: finding some parameter for ffb, it is importance (do later)
+
+**2.2. Force setting**
+ 
+ - Stop force: the force which prevent the wheel runs out of steering angle.
+ - Min force: if there is any force and it is below min force, wheelbase will play min force.
+ - Max force: if game ffb is greater than max force, wheelbase will play max force.
+
+**2.3. Advance filter**
+ 
+  The filters were you to make ffb smoother. The lower value, the smoother ffb, the smaller ffb. Adjust values when you think it is good :).
+
+ - Overall filter: apply filter for total force
+ - damper: apply filter for damper effect
+ - friction: apply filter for friction effect
+ - inertia: apply filter for inertia effect
+ - Q, gain (try adjust to recommend me the value).
+
+ 
+
+
+
