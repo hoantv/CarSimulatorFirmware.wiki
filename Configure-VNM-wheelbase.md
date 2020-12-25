@@ -1,4 +1,4 @@
-**A. Configuration**
+**A. Configuration for V1.13.1.1**
 
 **1. Hardware config**
 
