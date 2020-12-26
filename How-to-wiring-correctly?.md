@@ -55,5 +55,5 @@ not yet impletmented
 
  A -  —-R330---> PIN2 PC817 ------------PIN3 PC817 ----------------> GND (STM32).
 
-Same as B+/B- and Z+/Z-
+Same for B+/B- and Z+/Z- (3 x PC817 are needed in total).
 ```
