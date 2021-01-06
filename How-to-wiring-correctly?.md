@@ -26,12 +26,16 @@ Check the direction of the wheel on debug tab. When it turns left, xAxis descrea
 
 **Analog**
 
-not yet impletmented
+PC0,1,2,3
 
 **Button**
 
-not yet impletmented
+matrix 5*5
+column PD0,1,2,3,4
+row PE0,1,2,3,4.
 
+**FFB bar**
+PC9: WS2812B x 2
 **LCD**
 
 not yet impletmented
@@ -39,6 +43,7 @@ not yet impletmented
 **Interact with AC servo**
 
 not yet impletmented
+
 
 **IMPORTANCE**
 
