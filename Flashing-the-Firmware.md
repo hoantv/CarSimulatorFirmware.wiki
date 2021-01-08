@@ -4,4 +4,5 @@ Download the relevant files from the [Code](https://github.com/hoantv/CarSimulat
 
 Or use [this detailed guide](https://www.st.com/resource/en/user_manual/cd00262073-stm32-stlink-utility-software-description-stmicroelectronics.pdf) if you want to know more.
 
-Video: Not yet implemented
+Video: it is Alek's video
+https://www.youtube.com/watch?v=59Jt9A_PHA0&feature=youtu.be
