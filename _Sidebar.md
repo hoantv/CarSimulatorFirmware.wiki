@@ -41,7 +41,7 @@
 
 [iRacing](https://github.com/hoantv/CarSimulatorFirmware/wiki/iRacing)
 
-[rFactor 2]()
+rFactor 2
 
 [F1 2020](https://github.com/hoantv/CarSimulatorFirmware/wiki/F1-2020)
 # [Support](https://github.com/hoantv/CarSimulatorFirmware/wiki/How-to-Get-Support)
