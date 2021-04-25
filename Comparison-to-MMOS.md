@@ -37,6 +37,11 @@ Comparison to MMOS:
     <td class="tg-2fdn">1 kHz to 4 KHz (configurable)</td>
   </tr>
   <tr>
+    <td class="tg-2fdn">Control</td>
+    <td class="tg-2fdn">PWM</td>
+    <td class="tg-2fdn">PWM, DAC, CANOPEN, CAN,...</td>
+  </tr>
+  <tr>
     <td class="tg-2fdn">Last Updated</td>
     <td class="tg-2fdn">2014</td>
     <td class="tg-2fdn">November 2020</td>
