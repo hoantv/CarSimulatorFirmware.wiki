@@ -20,7 +20,7 @@ Check the direction of the wheel on debug tab. When it turns left, xAxis descrea
 
 **PWM**
 
-1. PE9 for using one PWM(PWM/DIR, 0..50..100), PE11 is DIR with PWM/DIR mode.
+1. PE9 for using one PWM(PWM/DIR, 0..50..100), From V1 PE8 replaces PE11 as DIR.
 
 2. PE9, PE11 for using 2 analog(PWM+-)
 
