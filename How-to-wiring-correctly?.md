@@ -28,7 +28,7 @@ PD15 - SDI MCP
 
 **PWM**
 
-1. PE9 for using one PWM(PWM/DIR, 0..50..100), From V1 PE8 replaces PE11 as DIR.
+1. PE9 for using one PWM(PWM/DIR, 0..50..100), From V1 PE8 replaces PE11 as DIR. With 0..50..100, you can use PE7 to active servo to prevent the servo rotate from 0 torque command.
 
 2. PE9, PE11 for using 2 analog(PWM+-)
 
