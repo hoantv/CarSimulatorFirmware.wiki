@@ -32,7 +32,8 @@ PB13 - SCK MCP
 
 PB14 - LDAC MCP
 
-PD15 - SDI MCP```
+PD15 - SDI MCP
+```
 
 **PWM**
 
