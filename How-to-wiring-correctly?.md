@@ -13,9 +13,10 @@ Pull up with 1k resistor.
 
 Check the direction of the wheel on debug tab. When it turns left, xAxis descrease and vice versa. If not, exchange Pa0 and pa1
 
-Control Mode: From V1, PE7 use to active servo driver (when stm32 connect to power, it will be high)
-All controller: PE8 as Dir in signal/dir
+**Control Mode:**  0..50..100 mode is danger. so from V1, I add PE7 use to active servo driver (when stm32 connect to power, it will be high)
 
+
+**All controller:** PE8 as Dir in signal/dir.
 
 **Internal DAC**
 1. PA4 for using one analog(signal/dir, 0..50..100)
@@ -25,10 +26,10 @@ All controller: PE8 as Dir in signal/dir
 2. Output1, Output2 for using 2 analog(signal+-)
 wiring like the shematic in page 27
 https://ww1.microchip.com/downloads/en/devicedoc/22250a.pdf
-PB12 - CS MCP
-PB13 - SCK MCP
-PB14 - LDAC MCP
-PD15 - SDI MCP
+`PB12 - CS MCP`
+`PB13 - SCK MCP`
+`PB14 - LDAC MCP`
+`PD15 - SDI MCP`
 **PWM**
 
 1. PE9 for using one PWM(signal/dir, 0..50..100)
