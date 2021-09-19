@@ -34,6 +34,7 @@ https://ww1.microchip.com/downloads/en/devicedoc/22250a.pdf
 `PB14 - LDAC MCP`
 
 `PD15 - SDI MCP`
+
 **PWM**
 
 1. PE9 for using one PWM(signal/dir, 0..50..100)
