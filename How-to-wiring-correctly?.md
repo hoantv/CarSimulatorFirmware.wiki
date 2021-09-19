@@ -26,9 +26,13 @@ Check the direction of the wheel on debug tab. When it turns left, xAxis descrea
 2. Output1, Output2 for using 2 analog(signal+-)
 wiring like the shematic in page 27
 https://ww1.microchip.com/downloads/en/devicedoc/22250a.pdf
+
 `PB12 - CS MCP`
+
 `PB13 - SCK MCP`
+
 `PB14 - LDAC MCP`
+
 `PD15 - SDI MCP`
 **PWM**
 
