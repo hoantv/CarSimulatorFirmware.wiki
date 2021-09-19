@@ -13,10 +13,10 @@ Pull up with 1k resistor.
 
 Check the direction of the wheel on debug tab. When it turns left, xAxis descrease and vice versa. If not, exchange Pa0 and pa1
 
-**Control Mode:**  0..50..100 mode is danger. so from V1, I add PE7 use to active servo driver (when stm32 connect to power, it will be high)
+**Note in Control Mode:** 
+- 0..50..100 mode is danger. so from V1, I add PE7 use to active servo driver (when stm32 connect to power, it will be high)
 
-
-**All controller:** PE8 as Dir in signal/dir.
+- PE8 as Dir in signal/dir.
 
 **Internal DAC**
 1. PA4 for using one analog(signal/dir, 0..50..100)
