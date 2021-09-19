@@ -48,8 +48,8 @@ PC0,1,2,3
 **Button**
 
 matrix 5*5
-column PD0,1,2,3,4
-row PE0,1,2,3,4.
+column PC6,7,8,pa8,pa9
+row pd11,12,13,14,15
 
 
 **IMPORTANCE**
