@@ -85,6 +85,12 @@ This reference table explains each of the parameters required for setup:
     <td>This the maximum RPM of your wheel and it determines how fast your wheel can rotate. Force feedback response works fine at 120RPM and it is safer than running a higher RPM because the higher this value is, the more dangerous your setup becomes if it starts spinning unexpectedly.</td>
   </tr>
   <tr>
+    <td>Pn257<br></td>
+    <td> Load moment of inertia ratio </td>
+    <td>20</td>
+    <td>This will increase inertial so maybe it may suppress such vibrations at straight, adjust to a value which you like.</td>
+  </tr>
+  <tr>
     <td>Fn007<br></td>
     <td>Simulation of torque command voltage correction</td>
     <td>N/A<br></td>
